@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:24:03.018Z",
+  "updatedAt": "2026-12-20T02:02:39.986Z",
   "routes": {
     "BOS-SJU-2027-01-04-2027-01-11": {
       "origin": "BOS",
@@ -7,9 +7,9 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:23:45.129Z",
+      "capturedAt": "2026-12-20T02:02:32.665Z",
       "lowestPrice": 616,
-      "avgPrice": 910.64,
+      "avgPrice": 897.91,
       "medianPrice": 911,
       "nOffers": 11,
       "priceLevel": "typical",
@@ -69,11 +69,11 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:23:48.561Z",
+      "capturedAt": "2026-12-20T02:02:35.425Z",
       "lowestPrice": 672,
-      "avgPrice": 909.6,
+      "avgPrice": 889.33,
       "medianPrice": 728,
-      "nOffers": 5,
+      "nOffers": 6,
       "priceLevel": "typical",
       "typicalLow": 480,
       "typicalHigh": 760,
@@ -86,6 +86,15 @@
           "totalDuration": 962,
           "departureTime": "2027-01-04 05:20",
           "arrivalTime": "2027-01-04 22:22"
+        },
+        {
+          "price": 728,
+          "airline": "American",
+          "flightNumbers": "AA 1517, AA 2687, AA 2150",
+          "stops": 2,
+          "totalDuration": 521,
+          "departureTime": "2027-01-04 06:00",
+          "arrivalTime": "2027-01-04 15:41"
         },
         {
           "price": 728,
@@ -113,15 +122,6 @@
           "totalDuration": 236,
           "departureTime": "2027-01-04 07:10",
           "arrivalTime": "2027-01-04 12:06"
-        },
-        {
-          "price": 1476,
-          "airline": "United",
-          "flightNumbers": "UA 4527, UA 2025",
-          "stops": 1,
-          "totalDuration": 392,
-          "departureTime": "2027-01-04 14:50",
-          "arrivalTime": "2027-01-04 22:22"
         }
       ]
     },
@@ -131,10 +131,10 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:24:02.996Z",
+      "capturedAt": "2026-12-20T02:02:30.817Z",
       "lowestPrice": 392,
-      "avgPrice": 771.12,
-      "medianPrice": 813,
+      "avgPrice": 791.94,
+      "medianPrice": 856,
       "nOffers": 17,
       "priceLevel": "typical",
       "typicalLow": 330,
@@ -193,10 +193,10 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:23:49.876Z",
+      "capturedAt": "2026-12-20T02:02:39.861Z",
       "lowestPrice": 956,
-      "avgPrice": 1245.67,
-      "medianPrice": 1150.5,
+      "avgPrice": 1284.42,
+      "medianPrice": 1145,
       "nOffers": 12,
       "priceLevel": "high",
       "typicalLow": 600,
@@ -230,6 +230,15 @@
           "arrivalTime": "2027-03-08 14:09"
         },
         {
+          "price": 993,
+          "airline": "American",
+          "flightNumbers": "AA 1245, AA 2437",
+          "stops": 1,
+          "totalDuration": 1186,
+          "departureTime": "2027-03-07 14:48",
+          "arrivalTime": "2027-03-08 11:34"
+        },
+        {
           "price": 1003,
           "airline": "Avianca",
           "flightNumbers": "AV 245, AV 128",
@@ -237,15 +246,6 @@
           "totalDuration": 620,
           "departureTime": "2027-03-07 00:15",
           "arrivalTime": "2027-03-07 11:35"
-        },
-        {
-          "price": 1003,
-          "airline": "Avianca",
-          "flightNumbers": "AV 21, AV 136",
-          "stops": 1,
-          "totalDuration": 590,
-          "departureTime": "2027-03-07 06:30",
-          "arrivalTime": "2027-03-07 17:20"
         }
       ]
     },
@@ -255,11 +255,11 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:23:46.681Z",
+      "capturedAt": "2026-12-20T02:02:31.810Z",
       "lowestPrice": 967,
-      "avgPrice": 1452.46,
-      "medianPrice": 1368,
-      "nOffers": 13,
+      "avgPrice": 1423.73,
+      "medianPrice": 1184,
+      "nOffers": 11,
       "priceLevel": "high",
       "typicalLow": 710,
       "typicalHigh": 930,
@@ -285,11 +285,20 @@
         {
           "price": 1172,
           "airline": "Air Canada",
-          "flightNumbers": "AC 8603, AC 1790",
+          "flightNumbers": "AC 8605, AC 1790",
           "stops": 1,
-          "totalDuration": 750,
-          "departureTime": "2027-03-07 05:30",
+          "totalDuration": 455,
+          "departureTime": "2027-03-07 10:25",
           "arrivalTime": "2027-03-07 19:00"
+        },
+        {
+          "price": 1181,
+          "airline": "Air Canada",
+          "flightNumbers": "AC 763, AC 1796",
+          "stops": 1,
+          "totalDuration": 705,
+          "departureTime": "2027-03-07 06:00",
+          "arrivalTime": "2027-03-07 18:45"
         },
         {
           "price": 1181,
@@ -299,15 +308,6 @@
           "totalDuration": 585,
           "departureTime": "2027-03-07 11:00",
           "arrivalTime": "2027-03-07 21:45"
-        },
-        {
-          "price": 1321,
-          "airline": "Avianca",
-          "flightNumbers": "AV 445, AV 365, AV 128",
-          "stops": 2,
-          "totalDuration": 1135,
-          "departureTime": "2027-03-07 15:40",
-          "arrivalTime": "2027-03-08 11:35"
         }
       ]
     },
@@ -317,11 +317,11 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-19T02:23:49.771Z",
+      "capturedAt": "2026-12-20T02:02:33.691Z",
       "lowestPrice": 889,
-      "avgPrice": 2065.43,
-      "medianPrice": 1946.5,
-      "nOffers": 14,
+      "avgPrice": 2011.87,
+      "medianPrice": 1898,
+      "nOffers": 15,
       "priceLevel": "typical",
       "typicalLow": 640,
       "typicalHigh": 1200,
