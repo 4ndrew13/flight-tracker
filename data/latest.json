@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:45:35.619Z",
+  "updatedAt": "2027-01-01T03:52:28.816Z",
   "routes": {
     "BOS-SJU-2027-01-04-2027-01-11": {
       "origin": "BOS",
@@ -7,14 +7,14 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:33.386Z",
+      "capturedAt": "2027-01-01T03:52:26.237Z",
       "lowestPrice": 620,
-      "avgPrice": 924.5,
-      "medianPrice": 984,
-      "nOffers": 6,
+      "avgPrice": 975.86,
+      "medianPrice": 953,
+      "nOffers": 7,
       "priceLevel": "typical",
-      "typicalLow": 335,
-      "typicalHigh": 690,
+      "typicalLow": 355,
+      "typicalHigh": 700,
       "offers": [
         {
           "price": 620,
@@ -35,7 +35,7 @@
           "arrivalTime": "2027-01-04 12:23"
         },
         {
-          "price": 984,
+          "price": 869,
           "airline": "JetBlue",
           "flightNumbers": "B6 161",
           "stops": 0,
@@ -44,7 +44,7 @@
           "arrivalTime": "2027-01-04 19:21"
         },
         {
-          "price": 984,
+          "price": 953,
           "airline": "JetBlue",
           "flightNumbers": "B6 561",
           "stops": 0,
@@ -53,13 +53,13 @@
           "arrivalTime": "2027-01-04 23:59"
         },
         {
-          "price": 1045,
-          "airline": "Delta",
-          "flightNumbers": "DL 1780",
-          "stops": 0,
-          "totalDuration": 250,
-          "departureTime": "2027-01-04 08:06",
-          "arrivalTime": "2027-01-04 13:16"
+          "price": 1050,
+          "airline": "American",
+          "flightNumbers": "AA 1004, AA 2150",
+          "stops": 1,
+          "totalDuration": 401,
+          "departureTime": "2027-01-04 08:00",
+          "arrivalTime": "2027-01-04 15:41"
         }
       ]
     },
@@ -69,14 +69,14 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:31.801Z",
+      "capturedAt": "2027-01-01T03:52:27.814Z",
       "lowestPrice": 836,
-      "avgPrice": 925.14,
-      "medianPrice": 888,
+      "avgPrice": 921.14,
+      "medianPrice": 912,
       "nOffers": 7,
       "priceLevel": "high",
       "typicalLow": 510,
-      "typicalHigh": 780,
+      "typicalHigh": 800,
       "offers": [
         {
           "price": 836,
@@ -106,7 +106,7 @@
           "arrivalTime": "2027-01-04 23:58"
         },
         {
-          "price": 888,
+          "price": 912,
           "airline": "American",
           "flightNumbers": "AA 1472, AA 2098",
           "stops": 1,
@@ -115,7 +115,7 @@
           "arrivalTime": "2027-01-04 21:16"
         },
         {
-          "price": 888,
+          "price": 912,
           "airline": "American",
           "flightNumbers": "AA 5901, AA 435",
           "stops": 1,
@@ -131,26 +131,26 @@
       "outboundDate": "2027-01-04",
       "returnDate": "2027-01-11",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:32.465Z",
-      "lowestPrice": 551,
-      "avgPrice": 761.81,
-      "medianPrice": 741.5,
+      "capturedAt": "2027-01-01T03:52:26.441Z",
+      "lowestPrice": 653,
+      "avgPrice": 883.19,
+      "medianPrice": 886.5,
       "nOffers": 16,
       "priceLevel": "typical",
-      "typicalLow": 375,
+      "typicalLow": 390,
       "typicalHigh": 720,
       "offers": [
         {
-          "price": 551,
+          "price": 653,
           "airline": "American",
-          "flightNumbers": "AA 1032, AA 3250",
+          "flightNumbers": "AA 1164, AA 2098",
           "stops": 1,
-          "totalDuration": 696,
-          "departureTime": "2027-01-04 21:00",
-          "arrivalTime": "2027-01-05 09:36"
+          "totalDuration": 747,
+          "departureTime": "2027-01-04 07:49",
+          "arrivalTime": "2027-01-04 21:16"
         },
         {
-          "price": 551,
+          "price": 653,
           "airline": "American",
           "flightNumbers": "AA 2157, AA 3051",
           "stops": 1,
@@ -159,25 +159,25 @@
           "arrivalTime": "2027-01-04 22:32"
         },
         {
-          "price": 702,
-          "airline": "JetBlue",
-          "flightNumbers": "B6 1003",
-          "stops": 0,
-          "totalDuration": 236,
-          "departureTime": "2027-01-04 09:59",
-          "arrivalTime": "2027-01-04 14:55"
+          "price": 653,
+          "airline": "American",
+          "flightNumbers": "AA 1032, AA 3250",
+          "stops": 1,
+          "totalDuration": 696,
+          "departureTime": "2027-01-04 21:00",
+          "arrivalTime": "2027-01-05 09:36"
         },
         {
-          "price": 702,
-          "airline": "JetBlue",
-          "flightNumbers": "B6 2703",
-          "stops": 0,
-          "totalDuration": 237,
-          "departureTime": "2027-01-04 15:15",
-          "arrivalTime": "2027-01-04 20:12"
+          "price": 696,
+          "airline": "American",
+          "flightNumbers": "AA 4397, AA 690, AA 507",
+          "stops": 2,
+          "totalDuration": 1616,
+          "departureTime": "2027-01-04 20:00",
+          "arrivalTime": "2027-01-05 23:56"
         },
         {
-          "price": 702,
+          "price": 804,
           "airline": "JetBlue",
           "flightNumbers": "B6 403",
           "stops": 0,
@@ -193,9 +193,9 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:35.600Z",
+      "capturedAt": "2027-01-01T03:52:28.802Z",
       "lowestPrice": 789,
-      "avgPrice": 1374,
+      "avgPrice": 1375.4,
       "medianPrice": 1383.5,
       "nOffers": 10,
       "priceLevel": "typical",
@@ -255,17 +255,17 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:33.221Z",
-      "lowestPrice": 920,
-      "avgPrice": 1441,
-      "medianPrice": 1476,
-      "nOffers": 13,
+      "capturedAt": "2027-01-01T03:52:27.526Z",
+      "lowestPrice": 802,
+      "avgPrice": 1363.5,
+      "medianPrice": 1310,
+      "nOffers": 12,
       "priceLevel": "typical",
       "typicalLow": 710,
       "typicalHigh": 930,
       "offers": [
         {
-          "price": 920,
+          "price": 802,
           "airline": "American",
           "flightNumbers": "AA 1072, AA 685, AA 2437",
           "stops": 2,
@@ -274,7 +274,7 @@
           "arrivalTime": "2027-03-08 12:49"
         },
         {
-          "price": 920,
+          "price": 802,
           "airline": "American",
           "flightNumbers": "AA 3790, AA 2687, AA 507",
           "stops": 2,
@@ -301,13 +301,13 @@
           "arrivalTime": "2027-03-07 19:00"
         },
         {
-          "price": 1252,
-          "airline": "COPA",
-          "flightNumbers": "CM 312, CM 748",
+          "price": 1181,
+          "airline": "Air Canada",
+          "flightNumbers": "AC 8691, AC 1798",
           "stops": 1,
-          "totalDuration": 582,
-          "departureTime": "2027-03-07 06:30",
-          "arrivalTime": "2027-03-07 17:12"
+          "totalDuration": 585,
+          "departureTime": "2027-03-07 11:00",
+          "arrivalTime": "2027-03-07 21:45"
         }
       ]
     },
@@ -317,17 +317,17 @@
       "outboundDate": "2027-03-07",
       "returnDate": "2027-03-12",
       "currency": "USD",
-      "capturedAt": "2026-12-31T03:45:34.416Z",
-      "lowestPrice": 886,
-      "avgPrice": 2240.9,
-      "medianPrice": 2084,
-      "nOffers": 10,
+      "capturedAt": "2027-01-01T03:52:27.686Z",
+      "lowestPrice": 1034,
+      "avgPrice": 1960.18,
+      "medianPrice": 2010,
+      "nOffers": 11,
       "priceLevel": "typical",
       "typicalLow": 640,
       "typicalHigh": 1200,
       "offers": [
         {
-          "price": 886,
+          "price": 1034,
           "airline": "American",
           "flightNumbers": "AA 4470, AA 685, AA 2437",
           "stops": 2,
@@ -336,16 +336,25 @@
           "arrivalTime": "2027-03-08 12:49"
         },
         {
-          "price": 1577,
+          "price": 1076,
           "airline": "American",
-          "flightNumbers": "AA 865, AA 2613",
+          "flightNumbers": "AA 3260, AA 507",
           "stops": 1,
-          "totalDuration": 547,
-          "departureTime": "2027-03-07 06:15",
-          "arrivalTime": "2027-03-07 16:22"
+          "totalDuration": 1329,
+          "departureTime": "2027-03-07 16:45",
+          "arrivalTime": "2027-03-08 15:54"
         },
         {
-          "price": 1772,
+          "price": 1149,
+          "airline": "American",
+          "flightNumbers": "AA 3260, AA 2437",
+          "stops": 1,
+          "totalDuration": 1144,
+          "departureTime": "2027-03-07 16:45",
+          "arrivalTime": "2027-03-08 12:49"
+        },
+        {
+          "price": 1408,
           "airline": "JetBlue",
           "flightNumbers": "B6 1076, B6 1777",
           "stops": 1,
@@ -354,22 +363,13 @@
           "arrivalTime": "2027-03-07 14:25"
         },
         {
-          "price": 1835,
-          "airline": "United",
-          "flightNumbers": "UA 4302, UA 2055",
+          "price": 1541,
+          "airline": "American",
+          "flightNumbers": "AA 865, AA 2613",
           "stops": 1,
-          "totalDuration": 1253,
-          "departureTime": "2027-03-07 19:35",
-          "arrivalTime": "2027-03-08 17:28"
-        },
-        {
-          "price": 2050,
-          "airline": "Southwest",
-          "flightNumbers": "WN 3279, WN 782",
-          "stops": 1,
-          "totalDuration": 475,
-          "departureTime": "2027-03-07 05:05",
-          "arrivalTime": "2027-03-07 14:00"
+          "totalDuration": 547,
+          "departureTime": "2027-03-07 06:15",
+          "arrivalTime": "2027-03-07 16:22"
         }
       ]
     }
